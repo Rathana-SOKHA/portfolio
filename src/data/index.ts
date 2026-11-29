@@ -66,7 +66,7 @@ export const skills = [
     icon: "Database",
     items: [
       { name: "MSQL", level: 90 },
-      { name: "Python", level: 72 },
+      { name: "MongoDB", level: 80 },
       { name: "Go", level: 55 },
       { name: "SQL", level: 82 },
     ],
