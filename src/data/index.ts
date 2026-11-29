@@ -67,8 +67,7 @@ export const skills = [
     items: [
       { name: "MSQL", level: 90 },
       { name: "MongoDB", level: 80 },
-      { name: "Go", level: 55 },
-      { name: "SQL", level: 82 },
+      { name: "PostgreSQL", level: 75 }
     ],
   },
   {
