@@ -65,7 +65,7 @@ export const skills = [
     category: "Database",
     icon: "Database",
     items: [
-      { name: "JavaScript / TypeScript", level: 95 },
+      { name: "MSQL", level: 90 },
       { name: "Python", level: 72 },
       { name: "Go", level: 55 },
       { name: "SQL", level: 82 },
