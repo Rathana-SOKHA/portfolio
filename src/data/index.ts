@@ -63,7 +63,7 @@ export const skills = [
   },
   {
     category: "Database",
-    icon: "Code2",
+    icon: "Database",
     items: [
       { name: "JavaScript / TypeScript", level: 95 },
       { name: "Python", level: 72 },
