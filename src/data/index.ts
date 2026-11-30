@@ -71,7 +71,7 @@ export const skills = [
     ],
   },
   {
-    category: "Frameworks & Libraries",
+    category: "Development Tools",
     icon: "Layers",
     items: [
       { name: "React Query / Zustand", level: 88 },
