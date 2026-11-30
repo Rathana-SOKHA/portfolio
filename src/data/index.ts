@@ -76,7 +76,7 @@ export const skills = [
     items: [
       { name: "Git/Github", level: 90 },
       { name: "VScode", level: 95 },
-      { name: "Postman", level: 78 },
+      { name: "Postman", level: 95 },
       { name: "Storybook", level: 70 },
     ],
   },
