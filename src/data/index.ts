@@ -75,7 +75,7 @@ export const skills = [
     icon: "Database",
     items: [
       { name: "Git/Github", level: 90 },
-      { name: "Prisma / TypeORM", level: 80 },
+      { name: "VScode", level: 95 },
       { name: "Jest / Testing Library", level: 78 },
       { name: "Storybook", level: 70 },
     ],
