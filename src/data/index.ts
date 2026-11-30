@@ -72,7 +72,7 @@ export const skills = [
   },
   {
     category: "Development Tools",
-    icon: "Layers",
+    icon: "Database",
     items: [
       { name: "React Query / Zustand", level: 88 },
       { name: "Prisma / TypeORM", level: 80 },
