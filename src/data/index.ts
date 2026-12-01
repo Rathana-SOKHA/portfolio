@@ -79,7 +79,7 @@ export const skills = [
       { name: "Postman", level: 95 },
       { name: "AWS/EC2", level: 80 },
       { name: "Docker/CI/CD", level: 80},
-      { name: "Jira"}
+      { name: "Jira", level: 80}
     ],
   },
   {
